@@ -1,0 +1,15 @@
+{
+  "name": "sample-terrazzo",
+  "version": "0.0.1",
+  "description": "Sample Terrazzo project",
+  "type": "module",
+  "devDependencies": {
+    "@terrazzo/cli": "^0.10.1",
+    "@terrazzo/plugin-css": "^0.10.2"
+  },
+  "scripts": {
+    "build": "tz build",
+    "check": "tz check",
+    "normalize": "node scripts/fix-token-types.js && tz normalize design.tokens.fixed.json -o tokens.json && rm design.tokens.fixed.json"
+  }
+}

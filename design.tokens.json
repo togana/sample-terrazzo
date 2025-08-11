@@ -1,0 +1,4761 @@
+{
+  "Color Primitives": {
+    "Slate": {
+      "100": {
+        "$type": "color",
+        "$value": "#f3f3f3",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#e3e3e3",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#cdcdcd",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#b2b2b2",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#949494",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#767676",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#5a5a5a",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#434343",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#303030",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#242424",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "White": {
+      "100": {
+        "$type": "color",
+        "$value": "#ffffff0d",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#ffffff1a",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#ffffff33",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#ffffff66",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#ffffffb3",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#ffffffcc",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#ffffffd9",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#ffffffe6",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#fffffff2",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Brand": {
+      "100": {
+        "$type": "color",
+        "$value": "#f5f5f5",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#e6e6e6",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d9d9d9",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#b3b3b3",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#757575",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#444444",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#383838",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#2c2c2c",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1e1e1e",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#111111",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Red": {
+      "100": {
+        "$type": "color",
+        "$value": "#fee9e7",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#fdd3d0",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#fcb3ad",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#f4776a",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#ec221f",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#c00f0c",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#900b09",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#690807",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#4d0b0a",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#300603",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Yellow": {
+      "100": {
+        "$type": "color",
+        "$value": "#fffbeb",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#fff1c2",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#ffe8a3",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#e8b931",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#e5a000",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#bf6a02",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#975102",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#682d03",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#522504",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#401b01",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Green": {
+      "100": {
+        "$type": "color",
+        "$value": "#ebffee",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#cff7d3",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#aff4c6",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#85e0a3",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#14ae5c",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#009951",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#008043",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#02542d",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#024023",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#062d1b",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Black": {
+      "100": {
+        "$type": "color",
+        "$value": "#0c0c0d0d",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#0c0c0d1a",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#0c0c0d33",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#0c0c0d66",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#0c0c0db3",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#0c0c0dcc",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#0c0c0dd9",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#0c0c0de6",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#0c0c0df2",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#0c0c0d",
+        "$description": "",
+        "scopes": [
+          "EFFECT_COLOR"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Pink": {
+      "100": {
+        "$type": "color",
+        "$value": "#fcf1fd",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#fae1fa",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#f5c0ef",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#f19edc",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#ea3fb8",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#d732a8",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#ba2a92",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#8a226f",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#57184a",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#3f1536",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Gray": {
+      "100": {
+        "$type": "color",
+        "$value": "#f5f5f5",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#e6e6e6",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d9d9d9",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#b3b3b3",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#757575",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#444444",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#383838",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#2c2c2c",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1e1e1e",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#111111",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    }
+  },
+  "Color": {
+    "Background": {
+      "Default": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.White.1000}",
+          "$description": "Bg/Default/Default",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.White.1000}",
+              "SDS Dark": "{Color Primitives.Gray.900}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.100}",
+          "$description": "Bg/Default/Secondary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.100}",
+              "SDS Dark": "{Color Primitives.Gray.800}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.300}",
+          "$description": "Bg/Default/Tertiary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.300}",
+              "SDS Dark": "{Color Primitives.Gray.600}"
+            }
+          }
+        },
+        "Default Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.100}",
+          "$description": "Bg/Default/Default Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.100}",
+              "SDS Dark": "{Color Primitives.Gray.700}"
+            }
+          }
+        },
+        "Secondary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.200}",
+          "$description": "Bg/Default/Secondary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.200}",
+              "SDS Dark": "{Color Primitives.Gray.900}"
+            }
+          }
+        },
+        "Tertiary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.400}",
+          "$description": "Bg/Default/Tertiary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.400}",
+              "SDS Dark": "{Color Primitives.Gray.700}"
+            }
+          }
+        }
+      },
+      "Brand": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.800}",
+          "$description": "Bg/Brand/Default",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.800}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.200}",
+          "$description": "Bg/Brand/Secondary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.200}",
+              "SDS Dark": "{Color Primitives.Brand.600}"
+            }
+          }
+        },
+        "Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.900}",
+          "$description": "Bg/Brand/Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.900}",
+              "SDS Dark": "{Color Primitives.Brand.300}"
+            }
+          }
+        },
+        "Secondary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.300}",
+          "$description": "Bg/Brand/Secondary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.300}",
+              "SDS Dark": "{Color Primitives.Brand.500}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.100}",
+          "$description": "Bg/Brand/Tertiary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.100}",
+              "SDS Dark": "{Color Primitives.Brand.600}"
+            }
+          }
+        },
+        "Tertiary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.200}",
+          "$description": "Bg/Brand/Tertiary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.200}",
+              "SDS Dark": "{Color Primitives.Brand.800}"
+            }
+          }
+        }
+      },
+      "Positive": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.500}",
+          "$description": "Bg/Positive/Default",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.500}",
+              "SDS Dark": "{Color Primitives.Green.700}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.200}",
+          "$description": "Bg/Positive/Secondary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.200}",
+              "SDS Dark": "{Color Primitives.Green.800}"
+            }
+          }
+        },
+        "Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.600}",
+          "$description": "Bg/Positive/Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.600}",
+              "SDS Dark": "{Color Primitives.Green.800}"
+            }
+          }
+        },
+        "Secondary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.300}",
+          "$description": "Bg/Positive/Secondary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.300}",
+              "SDS Dark": "{Color Primitives.Green.900}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.100}",
+          "$description": "Bg/Positive/Tertiary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.100}",
+              "SDS Dark": "{Color Primitives.Green.900}"
+            }
+          }
+        },
+        "Tertiary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.200}",
+          "$description": "Bg/Positive/Tertiary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.200}",
+              "SDS Dark": "{Color Primitives.Green.1000}"
+            }
+          }
+        }
+      },
+      "Warning": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.400}",
+          "$description": "Bg/Warning/Default",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.400}",
+              "SDS Dark": "{Color Primitives.Yellow.400}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.200}",
+          "$description": "Bg/Warning/Secondary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.200}",
+              "SDS Dark": "{Color Primitives.Yellow.800}"
+            }
+          }
+        },
+        "Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.500}",
+          "$description": "Bg/Warning/Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.500}",
+              "SDS Dark": "{Color Primitives.Yellow.500}"
+            }
+          }
+        },
+        "Secondary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.300}",
+          "$description": "Bg/Warning/Secondary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.300}",
+              "SDS Dark": "{Color Primitives.Yellow.900}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.100}",
+          "$description": "Bg/Warning/Tertiary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.100}",
+              "SDS Dark": "{Color Primitives.Yellow.900}"
+            }
+          }
+        },
+        "Tertiary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.200}",
+          "$description": "Bg/Warning/Tertiary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.200}",
+              "SDS Dark": "{Color Primitives.Yellow.1000}"
+            }
+          }
+        }
+      },
+      "Danger": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.500}",
+          "$description": "Bg/Danger/Default",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.500}",
+              "SDS Dark": "{Color Primitives.Red.600}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.200}",
+          "$description": "Bg/Danger/Secondary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.200}",
+              "SDS Dark": "{Color Primitives.Red.800}"
+            }
+          }
+        },
+        "Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.600}",
+          "$description": "Bg/Danger/Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.600}",
+              "SDS Dark": "{Color Primitives.Red.700}"
+            }
+          }
+        },
+        "Secondary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.300}",
+          "$description": "Bg/Danger/Secondary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.300}",
+              "SDS Dark": "{Color Primitives.Red.900}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.100}",
+          "$description": "Bg/Danger/Tertiary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.100}",
+              "SDS Dark": "{Color Primitives.Red.900}"
+            }
+          }
+        },
+        "Tertiary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.200}",
+          "$description": "Bg/Danger/Tertiary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.200}",
+              "SDS Dark": "{Color Primitives.Red.1000}"
+            }
+          }
+        }
+      },
+      "Disabled": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.300}",
+          "$description": "Bg/Disabled/Default",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.300}",
+              "SDS Dark": "{Color Primitives.Brand.700}"
+            }
+          }
+        }
+      },
+      "Utilities": {
+        "Scrim": {
+          "$type": "color",
+          "$value": "#ffffffcc",
+          "$description": "Bg/Utilities/Scrim",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "#ffffffcc",
+              "SDS Dark": "#000000cc"
+            }
+          }
+        },
+        "Overlay": {
+          "$type": "color",
+          "$value": "#00000080",
+          "$description": "Bg/Utilities/Overlay",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "#00000080",
+              "SDS Dark": "#00000080"
+            }
+          }
+        },
+        "Blanket": {
+          "$type": "color",
+          "$value": "#000000b3",
+          "$description": "Bg/Utilities/Blanket",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "#000000b3",
+              "SDS Dark": "#000000b3"
+            }
+          }
+        },
+        "Measurement": {
+          "$type": "color",
+          "$value": "{Color Primitives.Pink.200}",
+          "$description": "Bg/Utilities/Measurement",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Pink.200}",
+              "SDS Dark": "{Color Primitives.Pink.800}"
+            }
+          }
+        }
+      },
+      "Neutral": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.700}",
+          "$description": "Bg/Neutral/Default",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.700}",
+              "SDS Dark": "{Color Primitives.Slate.400}"
+            }
+          }
+        },
+        "Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.800}",
+          "$description": "Bg/Neutral/Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.800}",
+              "SDS Dark": "{Color Primitives.Slate.500}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.300}",
+          "$description": "Bg/Neutral/Secondary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.300}",
+              "SDS Dark": "{Color Primitives.Slate.900}"
+            }
+          }
+        },
+        "Secondary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.400}",
+          "$description": "Bg/Neutral/Secondary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.400}",
+              "SDS Dark": "{Color Primitives.Slate.1000}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.200}",
+          "$description": "Bg/Neutral/Tertiary",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.200}",
+              "SDS Dark": "{Color Primitives.Slate.900}"
+            }
+          }
+        },
+        "Tertiary Hover": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.300}",
+          "$description": "Bg/Neutral/Tertiary Hover",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "EFFECT_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.300}",
+              "SDS Dark": "{Color Primitives.Slate.1000}"
+            }
+          }
+        }
+      }
+    },
+    "Text": {
+      "Default": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.900}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.900}",
+              "SDS Dark": "{Color Primitives.White.1000}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.500}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.500}",
+              "SDS Dark": "{Color Primitives.White.500}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.400}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.400}",
+              "SDS Dark": "{Color Primitives.White.400}"
+            }
+          }
+        }
+      },
+      "Brand": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.800}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.600}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.600}",
+              "SDS Dark": "{Color Primitives.Brand.300}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.500}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.500}",
+              "SDS Dark": "{Color Primitives.Brand.400}"
+            }
+          }
+        },
+        "On Brand": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.100}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.100}",
+              "SDS Dark": "{Color Primitives.Brand.900}"
+            }
+          }
+        },
+        "On Brand Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.900}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.900}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        },
+        "On Brand Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.800}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        }
+      },
+      "Positive": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.800}",
+              "SDS Dark": "{Color Primitives.Green.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.600}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.600}",
+              "SDS Dark": "{Color Primitives.Green.400}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.500}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.500}",
+              "SDS Dark": "{Color Primitives.Green.600}"
+            }
+          }
+        },
+        "On Positive": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.100}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.100}",
+              "SDS Dark": "{Color Primitives.Green.100}"
+            }
+          }
+        },
+        "On Positive Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.800}",
+              "SDS Dark": "{Color Primitives.Green.100}"
+            }
+          }
+        },
+        "On Positive Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.800}",
+              "SDS Dark": "{Color Primitives.Green.100}"
+            }
+          }
+        }
+      },
+      "Warning": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.900}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.900}",
+              "SDS Dark": "{Color Primitives.Yellow.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.700}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.700}",
+              "SDS Dark": "{Color Primitives.Yellow.400}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.600}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.600}",
+              "SDS Dark": "{Color Primitives.Yellow.600}"
+            }
+          }
+        },
+        "On Warning": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.1000}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.1000}",
+              "SDS Dark": "{Color Primitives.Yellow.1000}"
+            }
+          }
+        },
+        "On Warning Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.800}",
+              "SDS Dark": "{Color Primitives.Yellow.100}"
+            }
+          }
+        },
+        "On Warning Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.900}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.900}",
+              "SDS Dark": "{Color Primitives.Yellow.100}"
+            }
+          }
+        }
+      },
+      "Danger": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.700}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.700}",
+              "SDS Dark": "{Color Primitives.Red.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.600}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.600}",
+              "SDS Dark": "{Color Primitives.Red.400}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.500}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.500}",
+              "SDS Dark": "{Color Primitives.Red.500}"
+            }
+          }
+        },
+        "On Danger": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.100}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.100}",
+              "SDS Dark": "{Color Primitives.Red.100}"
+            }
+          }
+        },
+        "On Danger Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.700}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.700}",
+              "SDS Dark": "{Color Primitives.Red.100}"
+            }
+          }
+        },
+        "On Danger Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.700}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.700}",
+              "SDS Dark": "{Color Primitives.Red.100}"
+            }
+          }
+        }
+      },
+      "Disabled": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.400}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.400}",
+              "SDS Dark": "{Color Primitives.Brand.500}"
+            }
+          }
+        },
+        "On Disabled": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.400}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.400}",
+              "SDS Dark": "{Color Primitives.Brand.400}"
+            }
+          }
+        }
+      },
+      "Utilities": {
+        "Text On Overlay": {
+          "$type": "color",
+          "$value": "{Color Primitives.Black.1000}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Black.1000}",
+              "SDS Dark": "{Color Primitives.White.1000}"
+            }
+          }
+        },
+        "Text On Measurement": {
+          "$type": "color",
+          "$value": "{Color Primitives.Pink.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Pink.800}",
+              "SDS Dark": "{Color Primitives.Pink.200}"
+            }
+          }
+        }
+      },
+      "Neutral": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.900}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.900}",
+              "SDS Dark": "{Color Primitives.Slate.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.700}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.700}",
+              "SDS Dark": "{Color Primitives.Slate.300}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.600}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.600}",
+              "SDS Dark": "{Color Primitives.Slate.400}"
+            }
+          }
+        },
+        "On Neutral": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.100}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.100}",
+              "SDS Dark": "{Color Primitives.Slate.1000}"
+            }
+          }
+        },
+        "On Neutral Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.900}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.900}",
+              "SDS Dark": "{Color Primitives.Slate.100}"
+            }
+          }
+        },
+        "On Neutral Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.800}",
+          "$description": "",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.800}",
+              "SDS Dark": "{Color Primitives.Slate.100}"
+            }
+          }
+        }
+      }
+    },
+    "Icon": {
+      "Default": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.900}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.900}",
+              "SDS Dark": "{Color Primitives.White.1000}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.500}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.500}",
+              "SDS Dark": "{Color Primitives.White.500}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.400}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.400}",
+              "SDS Dark": "{Color Primitives.White.400}"
+            }
+          }
+        }
+      },
+      "Brand": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.800}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.800}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.600}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.600}",
+              "SDS Dark": "{Color Primitives.Brand.300}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.500}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.500}",
+              "SDS Dark": "{Color Primitives.Brand.400}"
+            }
+          }
+        },
+        "On Brand": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.100}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.100}",
+              "SDS Dark": "{Color Primitives.Brand.900}"
+            }
+          }
+        },
+        "On Brand Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.900}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.900}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        },
+        "On Brand Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.800}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.800}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        }
+      },
+      "Positive": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.800}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.800}",
+              "SDS Dark": "{Color Primitives.Green.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.600}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.600}",
+              "SDS Dark": "{Color Primitives.Green.400}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.500}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.500}",
+              "SDS Dark": "{Color Primitives.Green.600}"
+            }
+          }
+        },
+        "On Positive": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.100}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.100}",
+              "SDS Dark": "{Color Primitives.Green.100}"
+            }
+          }
+        },
+        "On Positive Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.800}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.800}",
+              "SDS Dark": "{Color Primitives.Green.100}"
+            }
+          }
+        },
+        "On Positive Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.900}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.900}",
+              "SDS Dark": "{Color Primitives.Green.100}"
+            }
+          }
+        }
+      },
+      "Warning": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.900}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.900}",
+              "SDS Dark": "{Color Primitives.Yellow.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.700}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.700}",
+              "SDS Dark": "{Color Primitives.Yellow.400}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.600}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.600}",
+              "SDS Dark": "{Color Primitives.Yellow.600}"
+            }
+          }
+        },
+        "On Warning": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.1000}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.1000}",
+              "SDS Dark": "{Color Primitives.Yellow.1000}"
+            }
+          }
+        },
+        "On Warning Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.800}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.800}",
+              "SDS Dark": "{Color Primitives.Yellow.100}"
+            }
+          }
+        },
+        "On Warning Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.900}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.900}",
+              "SDS Dark": "{Color Primitives.Yellow.100}"
+            }
+          }
+        }
+      },
+      "Danger": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.700}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.700}",
+              "SDS Dark": "{Color Primitives.Red.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.600}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.600}",
+              "SDS Dark": "{Color Primitives.Red.400}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.500}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.500}",
+              "SDS Dark": "{Color Primitives.Red.500}"
+            }
+          }
+        },
+        "On Danger": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.100}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.100}",
+              "SDS Dark": "{Color Primitives.Red.100}"
+            }
+          }
+        },
+        "On Danger Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.700}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.700}",
+              "SDS Dark": "{Color Primitives.Red.100}"
+            }
+          }
+        },
+        "On Danger Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.700}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.700}",
+              "SDS Dark": "{Color Primitives.Red.100}"
+            }
+          }
+        }
+      },
+      "Disabled": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.400}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.400}",
+              "SDS Dark": "{Color Primitives.Brand.500}"
+            }
+          }
+        },
+        "On Disabled": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.400}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.400}",
+              "SDS Dark": "{Color Primitives.Brand.400}"
+            }
+          }
+        }
+      },
+      "Neutral": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.900}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.900}",
+              "SDS Dark": "{Color Primitives.Slate.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.700}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.700}",
+              "SDS Dark": "{Color Primitives.Slate.300}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.600}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.600}",
+              "SDS Dark": "{Color Primitives.Slate.400}"
+            }
+          }
+        },
+        "On Neutral": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.100}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.100}",
+              "SDS Dark": "{Color Primitives.Slate.1000}"
+            }
+          }
+        },
+        "On Neutral Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.900}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.900}",
+              "SDS Dark": "{Color Primitives.Slate.100}"
+            }
+          }
+        },
+        "On Neutral Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.800}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.800}",
+              "SDS Dark": "{Color Primitives.Slate.100}"
+            }
+          }
+        }
+      },
+      "Utilities": {
+        "Icon On Measurement": {
+          "$type": "color",
+          "$value": "{Color Primitives.Pink.800}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Pink.800}",
+              "SDS Dark": "{Color Primitives.Pink.200}"
+            }
+          }
+        },
+        "Icon": {
+          "$type": "color",
+          "$value": "{Color Primitives.Pink.600}",
+          "$description": "",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Pink.600}",
+              "SDS Dark": "{Color Primitives.Pink.400}"
+            }
+          }
+        }
+      }
+    },
+    "Border": {
+      "Default": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.300}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.300}",
+              "SDS Dark": "{Color Primitives.Gray.600}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.500}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.500}",
+              "SDS Dark": "{Color Primitives.Gray.500}"
+            }
+          }
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Gray.700}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Gray.700}",
+              "SDS Dark": "{Color Primitives.Gray.400}"
+            }
+          }
+        }
+      },
+      "Brand": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.800}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.800}",
+              "SDS Dark": "{Color Primitives.Brand.100}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.600}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.600}",
+              "SDS Dark": "{Color Primitives.Brand.300}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.500}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.500}",
+              "SDS Dark": "{Color Primitives.Brand.400}"
+            }
+          }
+        }
+      },
+      "Positive": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.800}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.800}",
+              "SDS Dark": "{Color Primitives.Green.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.600}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.600}",
+              "SDS Dark": "{Color Primitives.Green.400}"
+            }
+          }
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Green.500}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Green.500}",
+              "SDS Dark": "{Color Primitives.Green.600}"
+            }
+          }
+        }
+      },
+      "Warning": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.900}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.900}",
+              "SDS Dark": "{Color Primitives.Yellow.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.700}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.700}",
+              "SDS Dark": "{Color Primitives.Yellow.400}"
+            }
+          }
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Yellow.600}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Yellow.600}",
+              "SDS Dark": "{Color Primitives.Yellow.600}"
+            }
+          }
+        }
+      },
+      "Danger": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.700}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.700}",
+              "SDS Dark": "{Color Primitives.Red.200}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.600}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.600}",
+              "SDS Dark": "{Color Primitives.Red.400}"
+            }
+          }
+        },
+        "Tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Red.500}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Red.500}",
+              "SDS Dark": "{Color Primitives.Red.500}"
+            }
+          }
+        }
+      },
+      "Disabled": {
+        "default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Brand.400}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Brand.400}",
+              "SDS Dark": "{Color Primitives.Brand.600}"
+            }
+          }
+        }
+      },
+      "Utilities": {
+        "Measurement": {
+          "$type": "color",
+          "$value": "{Color Primitives.Pink.400}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Pink.400}",
+              "SDS Dark": "{Color Primitives.Pink.600}"
+            }
+          }
+        },
+        "Swatch": {
+          "$type": "color",
+          "$value": "#0000003d",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "#0000003d",
+              "SDS Dark": "#ffffff3d"
+            }
+          }
+        }
+      },
+      "Neutral": {
+        "Default": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.900}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.900}",
+              "SDS Dark": "{Color Primitives.Slate.100}"
+            }
+          }
+        },
+        "Secondary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.600}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.600}",
+              "SDS Dark": "{Color Primitives.Slate.500}"
+            }
+          }
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{Color Primitives.Slate.400}",
+          "$description": "",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "$extensions": {
+            "mode": {
+              "SDS Light": "{Color Primitives.Slate.400}",
+              "SDS Dark": "{Color Primitives.Slate.600}"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Typography Primitives": {
+    "Weight Thin": {
+      "$type": "string",
+      "$value": "100",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Extra Light": {
+      "$type": "string",
+      "$value": "200",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Light": {
+      "$type": "string",
+      "$value": "300",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Regular": {
+      "$type": "string",
+      "$value": "400",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Medium": {
+      "$type": "string",
+      "$value": "500",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Semibold": {
+      "$type": "string",
+      "$value": "600",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Bold": {
+      "$type": "string",
+      "$value": "700",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Extra Bold": {
+      "$type": "string",
+      "$value": "800",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Black": {
+      "$type": "string",
+      "$value": "900",
+      "$description": "",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 10": {
+      "$type": "dimension",
+      "$value": "72px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 09": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 08": {
+      "$type": "dimension",
+      "$value": "48px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 07": {
+      "$type": "dimension",
+      "$value": "40px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 06": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 05": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 04": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 03": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 02": {
+      "$type": "dimension",
+      "$value": "14px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Scale 01": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Family Sans": {
+      "$type": "string",
+      "$value": "Inter",
+      "$description": "",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Family Serif": {
+      "$type": "string",
+      "$value": "Noto Serif",
+      "$description": "",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Family Mono": {
+      "$type": "string",
+      "$value": "Roboto Mono",
+      "$description": "",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Light Italic": {
+      "$type": "string",
+      "$value": "Light Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Regular Italic": {
+      "$type": "string",
+      "$value": "Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Bold Italic": {
+      "$type": "string",
+      "$value": "Bold Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Thin Italic": {
+      "$type": "string",
+      "$value": "Thin Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Extralight Italic": {
+      "$type": "string",
+      "$value": "Extra Light Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Medium Italic": {
+      "$type": "string",
+      "$value": "Medium Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Semibold Italic": {
+      "$type": "string",
+      "$value": "Semi Bold Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Extra Bold Italic": {
+      "$type": "string",
+      "$value": "Extra Bold Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "Weight Black Italic": {
+      "$type": "string",
+      "$value": "Black Italic",
+      "$description": "",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "typography-styles": {
+      "Title Hero": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Title Hero.Font Family}",
+          "fontWeight": 700,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Title Hero.Size}",
+          "lineHeight": "120%",
+          "letterSpacing": "-3%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:380bcac349720958f48ba13789172981c371179c,"
+        }
+      },
+      "Title Page": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Title Page.Font Family}",
+          "fontWeight": 700,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Title Page.Size Base}",
+          "lineHeight": "120%",
+          "letterSpacing": "-2%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:0a854c518d63474e0870daf9ad193fd1bc328fed,"
+        }
+      },
+      "Subtitle": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Subtitle.Font Family}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Subtitle.Size Base}",
+          "lineHeight": "120%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:6d793d38c6373c9df99a4d9f78c146846f2ebd1d,"
+        }
+      },
+      "Heading": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Heading.Font Family}",
+          "fontWeight": 600,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Heading.Size Base}",
+          "lineHeight": "120%",
+          "letterSpacing": "-2%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:3fb6849250b8790b76698ad3c37ab12d037e2e6c,"
+        }
+      },
+      "Subheading": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Subheading.Font Family}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Subheading.Size Medium}",
+          "lineHeight": "120%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:f723fbba6dc60147bd4bc11f6c7f2ff9574b878a,"
+        }
+      },
+      "Body Base": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Body.Font Family}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Body.Size Medium}",
+          "lineHeight": "140%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:39be9c58760219763314d7460f7e1344adc0d597,"
+        }
+      },
+      "Body Strong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Body.Font Family}",
+          "fontWeight": 600,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Body.Size Medium}",
+          "lineHeight": "140%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:cb580de596bdfa349cdc2cbebeed28add2669fb6,"
+        }
+      },
+      "Body Emphasis": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Body.Font Family}",
+          "fontWeight": 400,
+          "fontStyle": "italic",
+          "fontSize": "{Typography.Body.Size Medium}",
+          "lineHeight": "140%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:65cdefe61ddbfafec02bc70dee0c7610c8be4972,"
+        }
+      },
+      "Body Link": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Body.Font Family}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Body.Size Medium}",
+          "lineHeight": "140%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:86ee4530be5f518fc2234f3777633164e87f1c41,"
+        }
+      },
+      "Body Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Body.Font Family}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Body.Size Small}",
+          "lineHeight": "140%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:a6983c7087907c497bcd39e78d07a2ed9856f510,"
+        }
+      },
+      "Body Small Strong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Body.Font Family}",
+          "fontWeight": 600,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Body.Size Small}",
+          "lineHeight": "140%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:440dd26f847ddadf8b90ac7ada8580c2939d6e77,"
+        }
+      },
+      "Body Code": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography.Code.Font Family}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography.Code.Size Base}",
+          "lineHeight": "100%",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "0",
+          "paragraphIndent": "0",
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:20bad5a7320b79a43b2f4f5d20db794425e681b1,"
+        }
+      },
+      "Single Line": {
+        "Body Base": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Typography.Body.Font Family}",
+            "fontWeight": 400,
+            "fontStyle": "normal",
+            "fontSize": "{Typography.Body.Size Medium}",
+            "lineHeight": "100%",
+            "letterSpacing": "0%",
+            "paragraphSpacing": "0",
+            "paragraphIndent": "0",
+            "textDecoration": "NONE",
+            "textCase": "ORIGINAL"
+          },
+          "$description": "Used for any text element where you need 100% line height. For example, an input field, a label.",
+          "$extensions": {
+            "styleId": "S:41af021a1e3c0b053f0b70376966ff509d257980,"
+          }
+        },
+        "Body Small Strong": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Typography.Body.Font Family}",
+            "fontWeight": 600,
+            "fontStyle": "normal",
+            "fontSize": "{Typography.Body.Size Small}",
+            "lineHeight": "100%",
+            "letterSpacing": "0%",
+            "paragraphSpacing": "0",
+            "paragraphIndent": "0",
+            "textDecoration": "NONE",
+            "textCase": "ORIGINAL"
+          },
+          "$description": "",
+          "$extensions": {
+            "styleId": "S:9d8dd5fdbaae91ae9450e91e866076dbf998d210,"
+          }
+        }
+      },
+      ".Utilities": {
+        "Component notes": {
+          "Regular": {
+            "$type": "typography",
+            "$value": {
+              "fontFamily": "{Typography Primitives.Family Mono}",
+              "fontWeight": 400,
+              "fontStyle": "normal",
+              "fontSize": "{Typography Primitives.Scale 03}",
+              "lineHeight": "140%",
+              "letterSpacing": "0%",
+              "paragraphSpacing": "0",
+              "paragraphIndent": "0",
+              "textDecoration": "NONE",
+              "textCase": "ORIGINAL"
+            },
+            "$description": "",
+            "$extensions": {
+              "styleId": "S:9198d01fc2070a5c232c7aaf39d6c85fd961bf17,"
+            }
+          },
+          "Bold": {
+            "$type": "typography",
+            "$value": {
+              "fontFamily": "{Typography Primitives.Family Mono}",
+              "fontWeight": 700,
+              "fontStyle": "normal",
+              "fontSize": "{Typography Primitives.Scale 03}",
+              "lineHeight": "140%",
+              "letterSpacing": "0%",
+              "paragraphSpacing": "0",
+              "paragraphIndent": "0",
+              "textDecoration": "NONE",
+              "textCase": "ORIGINAL"
+            },
+            "$description": "",
+            "$extensions": {
+              "styleId": "S:5d493eb77ea8e1e4a7e98252527b3044a7e44a89,"
+            }
+          }
+        }
+      }
+    },
+    "Grid-styles": {},
+    "effect-styles": {
+      "Drop Shadow": {
+        "100": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": false,
+              "color": "#0c0c0d0d",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.025}",
+              "blur": "4px",
+              "spread": "{Size.Depth.0}"
+            }
+          ]
+        },
+        "200": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": false,
+              "color": "#0c0c0d0d",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.025}",
+              "blur": "4px",
+              "spread": "{Size.Depth.0}"
+            },
+            {
+              "inset": false,
+              "color": "#0c0c0d1a",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.025}",
+              "blur": "4px",
+              "spread": "{Size.Depth.0}"
+            }
+          ]
+        },
+        "300": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": false,
+              "color": "#0c0c0d0d",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.100}",
+              "blur": "4px",
+              "spread": "{Size.Depth.Negative 025}"
+            },
+            {
+              "inset": false,
+              "color": "#0c0c0d1a",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.100}",
+              "blur": "4px",
+              "spread": "{Size.Depth.Negative 025}"
+            }
+          ]
+        },
+        "400": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": false,
+              "color": "#0c0c0d0d",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.100}",
+              "blur": "4px",
+              "spread": "{Size.Depth.Negative 100}"
+            },
+            {
+              "inset": false,
+              "color": "#0c0c0d1a",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.400}",
+              "blur": "32px",
+              "spread": "{Size.Depth.Negative 100}"
+            }
+          ]
+        },
+        "500": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": false,
+              "color": "#0c0c0d0d",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.100}",
+              "blur": "4px",
+              "spread": "{Size.Depth.Negative 100}"
+            },
+            {
+              "inset": false,
+              "color": "#0c0c0d1a",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.400}",
+              "blur": "16px",
+              "spread": "{Size.Depth.Negative 200}"
+            }
+          ]
+        },
+        "600": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": false,
+              "color": "#0c0c0d66",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.400}",
+              "blur": "32px",
+              "spread": "{Size.Depth.Negative 200}"
+            }
+          ]
+        }
+      },
+      "Blur": {
+        "Overlay": {
+          "$type": "blur",
+          "$value": {
+            "role": "background",
+            "blur": "{Size.Blur.100}"
+          }
+        },
+        "Layer": {
+          "$type": "blur",
+          "$value": {
+            "role": "layer",
+            "blur": "{Size.Blur.100}"
+          }
+        },
+        "Glass": {
+          "$type": "blur",
+          "$value": {
+            "role": "background",
+            "blur": "{Size.Blur.100}"
+          }
+        }
+      },
+      "Inner Shadow": {
+        "100": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": true,
+              "color": "#0c0c0d0d",
+              "offsetX": "0px",
+              "offsetY": "{Size.Depth.025}",
+              "blur": "4px",
+              "spread": "0px"
+            }
+          ]
+        },
+        "200": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": true,
+              "color": "#0c0c0d0d",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.025}",
+              "blur": "4px",
+              "spread": "{Size.Depth.0}"
+            }
+          ]
+        },
+        "300": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": true,
+              "color": "#0c0c0d0d",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.100}",
+              "blur": "4px",
+              "spread": "{Size.Depth.Negative 025}"
+            }
+          ]
+        },
+        "400": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": true,
+              "color": "#0c0c0d1a",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.400}",
+              "blur": "32px",
+              "spread": "{Size.Depth.Negative 100}"
+            }
+          ]
+        },
+        "500": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": true,
+              "color": "#0c0c0d1a",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.400}",
+              "blur": "16px",
+              "spread": "{Size.Depth.Negative 200}"
+            }
+          ]
+        },
+        "600": {
+          "$type": "shadow",
+          "$value": [
+            {
+              "inset": true,
+              "color": "#0c0c0d66",
+              "offsetX": "{Size.Depth.0}",
+              "offsetY": "{Size.Depth.400}",
+              "blur": "32px",
+              "spread": "{Size.Depth.Negative 200}"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "Responsive": {
+    "Device Width": {
+      "$type": "dimension",
+      "$value": "1200px",
+      "$description": "",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "$extensions": {
+        "mode": {
+          "Desktop": "1200px",
+          "Mobile": "375px",
+          "Tablet": "768px"
+        }
+      }
+    },
+    "Root Font Size": {
+      "$type": "dimension",
+      "$value": "{Typography Primitives.Scale 03}",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Desktop": "{Typography Primitives.Scale 03}",
+          "Mobile": "{Typography Primitives.Scale 03}",
+          "Tablet": "{Typography Primitives.Scale 03}"
+        }
+      }
+    },
+    "Scale": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$description": "",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Desktop": "1px",
+          "Mobile": "1.25px",
+          "Tablet": "1px"
+        }
+      }
+    },
+    "Device": {
+      "$type": "string",
+      "$value": "desktop",
+      "$description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "$extensions": {
+        "mode": {
+          "Desktop": "desktop",
+          "Mobile": "mobile",
+          "Tablet": "tablet"
+        }
+      }
+    }
+  },
+  "Size": {
+    "Space": {
+      "0": {
+        "$type": "dimension",
+        "$value": "0px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "150": {
+        "$type": "dimension",
+        "$value": "6px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "dimension",
+        "$value": "32px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1200": {
+        "$type": "dimension",
+        "$value": "48px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1600": {
+        "$type": "dimension",
+        "$value": "64px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "2400": {
+        "$type": "dimension",
+        "$value": "96px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "4000": {
+        "$type": "dimension",
+        "$value": "160px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 100": {
+        "$type": "dimension",
+        "$value": "-4px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 200": {
+        "$type": "dimension",
+        "$value": "-8px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 300": {
+        "$type": "dimension",
+        "$value": "-12px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 400": {
+        "$type": "dimension",
+        "$value": "-16px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 600": {
+        "$type": "dimension",
+        "$value": "-24px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "050": {
+        "$type": "dimension",
+        "$value": "2px",
+        "$description": "",
+        "scopes": [
+          "GAP"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Radius": {
+      "100": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "",
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "",
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "",
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Full": {
+        "$type": "dimension",
+        "$value": "9999px",
+        "$description": "",
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Depth": {
+      "0": {
+        "$type": "dimension",
+        "$value": "0px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "dimension",
+        "$value": "32px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "1200": {
+        "$type": "dimension",
+        "$value": "48px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "025": {
+        "$type": "dimension",
+        "$value": "1px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 025": {
+        "$type": "dimension",
+        "$value": "-1px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 100": {
+        "$type": "dimension",
+        "$value": "-4px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 200": {
+        "$type": "dimension",
+        "$value": "-8px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 400": {
+        "$type": "dimension",
+        "$value": "-16px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 800": {
+        "$type": "dimension",
+        "$value": "-32px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Negative 1200": {
+        "$type": "dimension",
+        "$value": "-48px",
+        "$description": "",
+        "scopes": [
+          "EFFECT_FLOAT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Stroke": {
+      "Border": {
+        "$type": "dimension",
+        "$value": "1px",
+        "$description": "",
+        "scopes": [
+          "ALL_SCOPES"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Focus Ring": {
+        "$type": "dimension",
+        "$value": "2px",
+        "$description": "",
+        "scopes": [
+          "ALL_SCOPES"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Blur": {
+      "100": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "",
+        "scopes": [
+          "ALL_SCOPES"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Icon": {
+      "Small": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "",
+        "scopes": [
+          "ALL_SCOPES"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Medium": {
+        "$type": "dimension",
+        "$value": "32px",
+        "$description": "",
+        "scopes": [
+          "ALL_SCOPES"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Large": {
+        "$type": "dimension",
+        "$value": "40px",
+        "$description": "",
+        "scopes": [
+          "ALL_SCOPES"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    }
+  },
+  "Typography": {
+    "Title Page": {
+      "Font Family": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Family Sans}",
+        "$description": "",
+        "scopes": [
+          "FONT_FAMILY"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Bold}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Small": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 07}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Base": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 08}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Large": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 09}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Subtitle": {
+      "Font Family": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Family Sans}",
+        "$description": "",
+        "scopes": [
+          "FONT_FAMILY"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Base": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 06}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Regular}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Large": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 07}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Small": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 05}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Body": {
+      "Font Family": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Family Sans}",
+        "$description": "",
+        "scopes": [
+          "FONT_FAMILY"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Medium": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 03}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight Regular": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Regular}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Large": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 04}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Small": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 02}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight Strong": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Semibold}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Style Italic": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Regular Italic}",
+        "$description": "",
+        "scopes": [
+          "ALL_SCOPES"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Code": {
+      "Font Family": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Family Mono}",
+        "$description": "",
+        "scopes": [
+          "FONT_FAMILY"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Base": {
+        "$type": "dimension",
+        "$value": "{Typography.Body.Size Medium}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight": {
+        "$type": "string",
+        "$value": "{Typography.Body.Font Weight Regular}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Large": {
+        "$type": "dimension",
+        "$value": "{Typography.Body.Size Large}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Small": {
+        "$type": "dimension",
+        "$value": "{Typography.Body.Size Small}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Heading": {
+      "Font Family": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Family Sans}",
+        "$description": "",
+        "scopes": [
+          "FONT_FAMILY"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Base": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 05}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Semibold}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Large": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 06}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Small": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 04}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Title Hero": {
+      "Font Family": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Family Sans}",
+        "$description": "",
+        "scopes": [
+          "FONT_FAMILY"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 10}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Bold}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "Subheading": {
+      "Font Family": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Family Sans}",
+        "$description": "",
+        "scopes": [
+          "FONT_FAMILY"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Small": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 03}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Medium": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 04}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Size Large": {
+        "$type": "dimension",
+        "$value": "{Typography Primitives.Scale 05}",
+        "$description": "",
+        "scopes": [
+          "FONT_SIZE"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "Font Weight": {
+        "$type": "string",
+        "$value": "{Typography Primitives.Weight Regular}",
+        "$description": "",
+        "scopes": [
+          "FONT_WEIGHT"
+        ],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "tokens-bruecke-meta": {
+      "useDTCGKeys": true,
+      "colorMode": "hex",
+      "variableCollections": [
+        "Color Primitives",
+        "Color",
+        "Typography Primitives",
+        "Responsive",
+        "Size",
+        "Typography"
+      ],
+      "createdAt": "2025-08-11T07:15:04.534Z"
+    }
+  }
+}
